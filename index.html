@@ -5,32 +5,21 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Sri Aandal Vastushastram | ஸ்ரீ ஆண்டாள் வாஸ்து சாஸ்திரம்</title>
   <script src="https://cdn.tailwindcss.com"></script>
-  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Tamil:wght@400;500;600;700;800;900&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Tamil:wght@400;600;700;800;900&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
   <style>
     body {
       font-family: 'Noto Sans Tamil', 'Plus Jakarta Sans', sans-serif;
-      background: radial-gradient(circle at top, #F8F1E3 0%, #EDE2CC 55%, #E3D3B4 100%);
+      background: linear-gradient(180deg, #F6EFE0 0%, #E7D7B9 100%);
       color: #1E293B;
     }
-    .grand-container {
-      background: linear-gradient(180deg, #FFFDF9 0%, #FAF5EA 100%);
-      border: 3px solid #C68B2C;
-      box-shadow:
-        0 0 0 5px #0D3B24,
-        0 0 0 8px rgba(198, 139, 44, 0.35),
-        0 25px 60px rgba(13, 59, 36, 0.22);
+    .grand-box {
+      background: #FFFDF8;
+      border: 2px solid #C68B2C;
+      box-shadow: 0 0 0 4px #0D3B24, 0 14px 32px rgba(13, 59, 36, 0.16);
     }
-    .royal-card {
-      background: linear-gradient(180deg, #FFFFFF 0%, #FFFDF8 100%);
-      border: 1.5px solid rgba(198, 139, 44, 0.45);
-      box-shadow: 0 10px 25px rgba(13, 59, 36, 0.06);
-    }
-    .gold-divider {
-      height: 2px;
-      background: linear-gradient(90deg, transparent, #C68B2C, #F3C669, #C68B2C, transparent);
-    }
-    .logo-halo {
-      box-shadow: 0 0 0 4px #FFFDF9, 0 0 0 7px #C68B2C, 0 12px 28px rgba(13, 59, 36, 0.25);
+    .card-box {
+      background: #FFFFFF;
+      border: 1px solid rgba(198, 139, 44, 0.45);
     }
     @keyframes scrollStrip {
       0% { transform: translateY(0); }
@@ -39,168 +28,111 @@
     .animate-strip {
       display: flex;
       flex-direction: column;
-      gap: 0.5rem;
-      animation: scrollStrip 14s linear infinite;
-    }
-    .strip-box:hover .animate-strip {
-      animation-play-state: paused;
+      gap: 0.35rem;
+      animation: scrollStrip 12s linear infinite;
     }
   </style>
 </head>
-<body class="p-2.5 sm:p-6 min-h-screen flex items-center justify-center">
-  <div class="w-full max-w-4xl grand-container rounded-3xl p-4 sm:p-8 space-y-6">
+<body class="p-2 sm:p-4 min-h-screen flex items-center justify-center">
+  <div class="w-full max-w-3xl grand-box rounded-2xl p-3 sm:p-5 space-y-3">
 
-    <!-- Grand Header & Logo -->
-    <header class="text-center space-y-2.5 pb-4">
-      <div class="inline-block px-4 py-1 rounded-full bg-[#0D3B24] text-[#F5D076] text-xs font-extrabold tracking-wider uppercase shadow-sm">
+    <!-- Compact Header -->
+    <header class="text-center space-y-1.5 border-b border-amber-200 pb-2.5">
+      <div class="inline-block px-3 py-0.5 rounded-full bg-[#0D3B24] text-[#F5D076] text-[11px] font-extrabold">
         ✦ பாரம்பரிய வாஸ்து சாஸ்திரம் &amp; பயிற்சி ✦
       </div>
 
-      <div class="flex justify-center pt-1">
-        <img src="885557.png" alt="Sri Aandal Vastushastram Logo" class="w-28 h-28 sm:w-32 sm:h-32 rounded-2xl object-cover logo-halo bg-white" />
+      <div class="flex items-center justify-center gap-3 pt-0.5">
+        <img src="885557.png" alt="Sri Aandal Vastushastram Logo" class="w-14 h-14 sm:w-16 sm:h-16 rounded-xl object-cover border-2 border-[#C68B2C] bg-white shrink-0" />
+        <div class="text-left">
+          <h1 class="text-lg sm:text-2xl font-black text-[#0D3B24] leading-tight">
+            ஸ்ரீ ஆண்டாள் வாஸ்து சாஸ்திரம்
+          </h1>
+          <p class="text-[11px] sm:text-xs font-extrabold text-[#7A1616] tracking-wide uppercase">
+            Sri Aandal Vastushastram
+          </p>
+          <p class="text-xs sm:text-sm font-extrabold text-[#8A5308]">
+            “அறியாமையை உடைத்திட ஒரு வாய்ப்பு”
+          </p>
+        </div>
       </div>
 
-      <div class="space-y-0.5 pt-1">
-        <h1 class="text-2xl sm:text-4xl font-black text-[#0D3B24] tracking-tight">
-          ஸ்ரீ ஆண்டாள் வாஸ்து சாஸ்திரம்
-        </h1>
-        <p class="text-sm sm:text-base font-extrabold text-[#7A1616] tracking-wider uppercase">
-          Sri Aandal Vastushastram
-        </p>
-      </div>
-
-      <div class="py-1 px-4 rounded-2xl bg-amber-50/90 border border-amber-300/80 inline-block">
-        <p class="text-base sm:text-lg font-extrabold text-[#8A5308]">
-          “அறியாமையை உடைத்திட ஒரு வாய்ப்பு”
-        </p>
-      </div>
-
-      <div class="pt-1 flex flex-wrap items-center justify-center gap-3 text-sm sm:text-base">
-        <a href="https://wa.me/917992027992" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 bg-gradient-to-r from-[#0D3B24] to-[#165B38] text-white px-4 py-2 rounded-full font-extrabold shadow-md hover:brightness-110 transition">
+      <div class="pt-0.5">
+        <a href="https://wa.me/917992027992" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 bg-[#0D3B24] text-white px-3.5 py-1 rounded-full text-xs font-extrabold shadow hover:brightness-110 transition">
           <span>💬</span>
           <span>WhatsApp: 7992 02 7992</span>
         </a>
       </div>
-
-      <div class="gold-divider mt-4"></div>
     </header>
 
-    <!-- Box 1: Vastu Class (Primary Focus) -->
-    <section class="royal-card rounded-2xl p-4 sm:p-6">
-      <div class="flex flex-col sm:flex-row gap-5 items-stretch">
-        <div class="flex-1 space-y-3">
-          <div class="inline-flex items-center gap-1.5 bg-gradient-to-r from-amber-100 to-yellow-100 border border-amber-300 text-[#7A4905] text-xs font-extrabold px-3 py-1 rounded-full">
-            <span>✦</span>
-            <span>சிறப்புப் பயிற்சி வகுப்பு</span>
+    <!-- Section 1: Vastu Class -->
+    <section class="card-box rounded-xl p-3 sm:p-4">
+      <div class="flex flex-row gap-3 items-center justify-between">
+        <div class="flex-1 space-y-1">
+          <div class="flex items-center gap-2">
+            <h2 class="text-base sm:text-lg font-black text-[#0D3B24]">வாஸ்து வகுப்பு</h2>
+            <span class="bg-amber-100 text-[#7A4905] text-[10px] font-extrabold px-2 py-0.5 rounded-full border border-amber-300">
+              3 மாதத்திற்கு ஒருமுறை
+            </span>
           </div>
-
-          <h2 class="text-xl sm:text-2xl font-black text-[#0D3B24]">
-            வாஸ்து வகுப்பு
-          </h2>
-
-          <p class="text-sm sm:text-base text-slate-700 leading-relaxed font-medium">
-            மூன்று மாதத்திற்கு ஒருமுறை வாஸ்து வகுப்பு நடைபெறும். உங்கள் தகவல்களை பகிர்ந்து வாஸ்து வகுப்பில் கலந்து கொண்டு உங்களுடைய வாழ்க்கையை அடுத்த கட்ட நகர்வுக்கு எடுத்துச் செல்லுங்கள்.
+          <p class="text-xs text-slate-700 leading-snug">
+            உங்கள் தகவல்களைப் பகிர்ந்து வாஸ்து வகுப்பில் கலந்து கொண்டு வாழ்க்கையை அடுத்த கட்டத்திற்கு எடுத்துச் செல்லுங்கள்.
           </p>
-
           <div class="pt-1">
-            <button type="button" onclick="openClassModal()" class="bg-gradient-to-r from-[#0D3B24] to-[#19663F] hover:brightness-110 text-[#FFFDF9] font-extrabold text-sm px-6 py-2.5 rounded-xl shadow-md transition cursor-pointer">
+            <button type="button" onclick="openClassModal()" class="bg-[#0D3B24] hover:brightness-110 text-white font-extrabold text-xs px-4 py-1.5 rounded-lg shadow transition cursor-pointer">
               Register Now →
             </button>
           </div>
         </div>
 
-        <!-- One-side compact scrolling image strip -->
-        <div class="strip-box w-full sm:w-44 h-36 sm:h-44 rounded-2xl border-2 border-amber-300/80 bg-gradient-to-b from-amber-50 to-emerald-50/40 overflow-hidden shrink-0 shadow-inner">
-          <div class="animate-strip p-1.5">
-            <img src="885514.png" alt="ஜனவரி 16 வகுப்பு துவக்கம்" class="h-24 w-full rounded-xl object-cover border border-amber-300" />
-            <div class="h-20 rounded-xl bg-gradient-to-r from-emerald-50 to-teal-50 border border-emerald-300 flex items-center justify-center text-xs font-extrabold text-emerald-950">Class Photo 2</div>
-            <img src="885514.png" alt="ஜனவரி 16 வகுப்பு துவக்கம்" class="h-24 w-full rounded-xl object-cover border border-amber-300" />
-            <div class="h-20 rounded-xl bg-gradient-to-r from-emerald-50 to-teal-50 border border-emerald-300 flex items-center justify-center text-xs font-extrabold text-emerald-950">Class Photo 2</div>
+        <div class="w-24 h-24 sm:w-28 sm:h-24 rounded-xl border border-amber-300 bg-amber-50 overflow-hidden shrink-0">
+          <div class="animate-strip p-1">
+            <img src="885514.png" alt="ஜனவரி 16 வகுப்பு துவக்கம்" class="h-16 w-full rounded-lg object-cover border border-amber-200" />
+            <img src="885514.png" alt="ஜனவரி 16 வகுப்பு துவக்கம்" class="h-16 w-full rounded-lg object-cover border border-amber-200" />
           </div>
         </div>
       </div>
     </section>
 
-    <!-- Box 2: Visitors / Free Consultation -->
-    <section class="royal-card rounded-2xl p-4 sm:p-6 space-y-4">
-      <div class="flex flex-wrap items-center gap-2">
-        <h2 class="text-lg sm:text-2xl font-black text-[#7A1616]">
-          இலவச ஆலோசனைக் கூடம்
-        </h2>
-        <span class="bg-red-100 text-red-900 border border-red-300 text-xs font-extrabold px-3 py-0.5 rounded-full">
+    <!-- Section 2: Free Consultation -->
+    <section class="card-box rounded-xl p-3 sm:p-4 space-y-2">
+      <div class="flex items-center justify-between gap-2">
+        <h2 class="text-base sm:text-lg font-black text-[#7A1616]">இலவச ஆலோசனைக் கூடம்</h2>
+        <span class="bg-red-100 text-red-900 border border-red-300 text-[10px] font-extrabold px-2.5 py-0.5 rounded-full">
           Registration Must
         </span>
       </div>
 
-      <form onsubmit="submitConsultation(event)" class="space-y-3.5">
-        <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
-          <input type="text" id="visName" required placeholder="உங்கள் பெயர்" class="border border-amber-300 bg-white rounded-xl px-3 py-2.5 text-sm focus:outline-none focus:border-[#0D3B24]" />
-          <input type="tel" id="visPhone" required placeholder="போன் நம்பர்" class="border border-amber-300 bg-white rounded-xl px-3 py-2.5 text-sm focus:outline-none focus:border-[#0D3B24]" />
+      <form onsubmit="submitConsultation(event)" class="space-y-2">
+        <div class="grid grid-cols-2 gap-2">
+          <input type="text" id="visName" required placeholder="உங்கள் பெயர்" class="border border-amber-300 bg-amber-50/30 rounded-lg px-2.5 py-1.5 text-xs focus:outline-none focus:border-[#0D3B24]" />
+          <input type="tel" id="visPhone" required placeholder="போன் நம்பர்" class="border border-amber-300 bg-amber-50/30 rounded-lg px-2.5 py-1.5 text-xs focus:outline-none focus:border-[#0D3B24]" />
         </div>
 
-        <div class="space-y-2">
-          <p class="text-xs sm:text-sm font-extrabold text-[#0D3B24]">
-            கீழே உள்ள 4 ஊர்களில் விருப்பமான ஊரைத் தேர்ந்தெடுத்து உறுதி செய்யவும்:
-          </p>
-
-          <div class="space-y-2 text-xs sm:text-sm font-bold text-slate-800">
-            <label class="flex items-center justify-between gap-2 p-2.5 rounded-xl bg-amber-50/80 border border-amber-300 cursor-pointer hover:bg-amber-100/70 transition">
-              <span class="flex items-center gap-2.5">
-                <input type="radio" name="visPlace" value="1) சுவாமிமலை, தஞ்சாவூர் மாவட்டம் — பிரதி மாதம் கிருத்திகை" required class="accent-[#0D3B24] w-4 h-4" />
-                <span>1) சுவாமிமலை, தஞ்சாவூர் மாவட்டம் — பிரதி மாதம் கிருத்திகை</span>
-              </span>
-              <span class="text-[11px] font-extrabold text-[#0D3B24] bg-white px-2 py-0.5 rounded-full border border-amber-200 shrink-0">Select / Approve</span>
-            </label>
-
-            <label class="flex items-center justify-between gap-2 p-2.5 rounded-xl bg-amber-50/80 border border-amber-300 cursor-pointer hover:bg-amber-100/70 transition">
-              <span class="flex items-center gap-2.5">
-                <input type="radio" name="visPlace" value="2) தஞ்சாவூர் புன்னைநல்லூர் மாரியம்மன் — முதல் ஞாயிறு" class="accent-[#0D3B24] w-4 h-4" />
-                <span>2) தஞ்சாவூர் புன்னைநல்லூர் மாரியம்மன் — முதல் ஞாயிறு</span>
-              </span>
-              <span class="text-[11px] font-extrabold text-[#0D3B24] bg-white px-2 py-0.5 rounded-full border border-amber-200 shrink-0">Select / Approve</span>
-            </label>
-
-            <label class="flex items-center justify-between gap-2 p-2.5 rounded-xl bg-amber-50/80 border border-amber-300 cursor-pointer hover:bg-amber-100/70 transition">
-              <span class="flex items-center gap-2.5">
-                <input type="radio" name="visPlace" value="3) வள்ளியூர், திருநெல்வேலி மாவட்டம் — கடைசி வெள்ளி" class="accent-[#0D3B24] w-4 h-4" />
-                <span>3) வள்ளியூர், திருநெல்வேலி மாவட்டம் — கடைசி வெள்ளி</span>
-              </span>
-              <span class="text-[11px] font-extrabold text-[#0D3B24] bg-white px-2 py-0.5 rounded-full border border-amber-200 shrink-0">Select / Approve</span>
-            </label>
-
-            <label class="flex items-center justify-between gap-2 p-2.5 rounded-xl bg-amber-50/80 border border-amber-300 cursor-pointer hover:bg-amber-100/70 transition">
-              <span class="flex items-center gap-2.5">
-                <input type="radio" name="visPlace" value="4) திருவிடைமருதூர், கும்பகோணம் மாவட்டம் — வளர்பிறை பிரதோஷம்" class="accent-[#0D3B24] w-4 h-4" />
-                <span>4) திருவிடைமருதூர், கும்பகோணம் மாவட்டம் — வளர்பிறை பிரதோஷம்</span>
-              </span>
-              <span class="text-[11px] font-extrabold text-[#0D3B24] bg-white px-2 py-0.5 rounded-full border border-amber-200 shrink-0">Select / Approve</span>
-            </label>
-          </div>
+        <div>
+          <select id="visPlace" required class="w-full border border-amber-300 bg-amber-50/60 rounded-lg px-2.5 py-2 text-xs font-bold text-slate-800 focus:outline-none focus:border-[#0D3B24]">
+            <option value="">நேரடியாகப் பார்ப்பதற்கான இடத்தேர்வு (இங்கே கிளிக் செய்து ஊரைத் தேர்ந்தெடுக்கவும்)</option>
+            <option value="சுவாமிமலை, தஞ்சாவூர் மாவட்டம் — பிரதி மாதம் கிருத்திகை">சுவாமிமலை, தஞ்சாவூர் மாவட்டம் — பிரதி மாதம் கிருத்திகை</option>
+            <option value="தஞ்சாவூர் புன்னைநல்லூர் மாரியம்மன் — முதல் ஞாயிறு">தஞ்சாவூர் புன்னைநல்லூர் மாரியம்மன் — முதல் ஞாயிறு</option>
+            <option value="வள்ளியூர், திருநெல்வேலி மாவட்டம் — கடைசி வெள்ளி">வள்ளியூர், திருநெல்வேலி மாவட்டம் — கடைசி வெள்ளி</option>
+            <option value="திருவிடைமருதூர், கும்பகோணம் மாவட்டம் — வளர்பிறை பிரதோஷம்">திருவிடைமருதூர், கும்பகோணம் மாவட்டம் — வளர்பிறை பிரதோஷம்</option>
+          </select>
         </div>
 
-        <button type="submit" class="w-full bg-gradient-to-r from-[#B45309] to-[#D97706] hover:brightness-110 text-white font-extrabold text-sm rounded-xl px-4 py-3 shadow-md transition cursor-pointer">
+        <button type="submit" class="w-full bg-gradient-to-r from-[#B45309] to-[#D97706] hover:brightness-110 text-white font-extrabold text-xs rounded-lg px-3 py-2 shadow transition cursor-pointer">
           பதிவேற்றவும்
         </button>
       </form>
     </section>
 
-    <!-- Bottom Footer -->
-    <footer class="royal-card rounded-2xl p-4 sm:p-5 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
-      <div class="flex items-center gap-3.5">
-        <img src="250558.png" alt="Sri Ram Manogar V" class="w-16 h-16 sm:w-20 sm:h-20 rounded-full object-cover object-top border-2 border-[#C68B2C] ring-2 ring-[#0D3B24]/20 shrink-0 shadow" />
-        <div>
-          <p class="font-black text-base sm:text-lg text-[#0D3B24]">Sri Ram Manogar V</p>
-          <p class="text-xs sm:text-sm font-bold text-[#7A1616]">Senior Vastu Consultant</p>
-          <div class="mt-1.5 flex flex-wrap items-center gap-4 text-xs sm:text-sm font-extrabold text-slate-800">
-            <a href="tel:+919088804545" class="inline-flex items-center gap-1.5 text-[#0D3B24] hover:underline">
-              <span>📞</span>
-              <span>9088804545</span>
-            </a>
-            <a href="mailto:support@sriandalvastusasthram.com" class="inline-flex items-center gap-1.5 text-[#7A1616] hover:underline">
-              <span>✉️</span>
-              <span>support@sriandalvastusasthram.com</span>
-            </a>
-          </div>
+    <!-- Compact Footer -->
+    <footer class="card-box rounded-xl p-2.5 sm:p-3 flex items-center gap-3">
+      <img src="250558.png" alt="Sri Ram Manogar V" class="w-12 h-12 sm:w-14 sm:h-14 rounded-full object-cover object-top border-2 border-[#C68B2C] bg-white shrink-0" />
+      <div class="text-xs space-y-0.5">
+        <p class="font-black text-sm text-[#0D3B24]">Sri Ram Manogar V <span class="text-[11px] font-bold text-[#7A1616]">• Senior Vastu Consultant</span></p>
+        <div class="flex flex-wrap items-center gap-3 font-extrabold text-slate-800 text-[11px]">
+          <a href="tel:+919088804545" class="text-[#0D3B24] hover:underline">📞 9088804545</a>
+          <a href="mailto:support@sriandalvastusasthram.com" class="text-[#7A1616] hover:underline">✉️ support@sriandalvastusasthram.com</a>
         </div>
       </div>
     </footer>
@@ -209,16 +141,16 @@
 
   <!-- Register Now Modal -->
   <div id="classModal" class="fixed inset-0 bg-black/60 hidden items-center justify-center p-4 z-50">
-    <div class="bg-[#FFFDF9] rounded-2xl max-w-md w-full p-5 sm:p-6 space-y-4 border-2 border-[#C68B2C] shadow-2xl">
-      <div class="flex items-center justify-between border-b border-amber-200 pb-2.5">
-        <h3 class="text-lg font-black text-[#0D3B24]">வாஸ்து வகுப்பு - Register Now</h3>
-        <button type="button" onclick="closeClassModal()" class="text-slate-500 hover:text-slate-800 font-bold text-lg px-2 cursor-pointer">✕</button>
+    <div class="bg-[#FFFDF9] rounded-2xl max-w-sm w-full p-4 space-y-3 border-2 border-[#C68B2C] shadow-2xl">
+      <div class="flex items-center justify-between border-b border-amber-200 pb-2">
+        <h3 class="text-sm font-black text-[#0D3B24]">வாஸ்து வகுப்பு - Register Now</h3>
+        <button type="button" onclick="closeClassModal()" class="text-slate-500 font-bold text-base px-1.5 cursor-pointer">✕</button>
       </div>
-      <form onsubmit="submitClassForm(event)" class="space-y-3">
-        <input type="text" id="clsName" required placeholder="பெயர்" class="w-full border border-amber-300 bg-white rounded-xl px-3 py-2 text-sm focus:outline-none focus:border-[#0D3B24]" />
-        <input type="tel" id="clsPhone" required placeholder="போன் நம்பர்" class="w-full border border-amber-300 bg-white rounded-xl px-3 py-2 text-sm focus:outline-none focus:border-[#0D3B24]" />
-        <input type="text" id="clsCity" required placeholder="ஊர்" class="w-full border border-amber-300 bg-white rounded-xl px-3 py-2 text-sm focus:outline-none focus:border-[#0D3B24]" />
-        <button type="submit" class="w-full bg-gradient-to-r from-[#0D3B24] to-[#19663F] hover:brightness-110 text-white font-extrabold py-2.5 rounded-xl text-sm shadow transition cursor-pointer">
+      <form onsubmit="submitClassForm(event)" class="space-y-2.5">
+        <input type="text" id="clsName" required placeholder="பெயர்" class="w-full border border-amber-300 bg-white rounded-lg px-3 py-1.5 text-xs focus:outline-none focus:border-[#0D3B24]" />
+        <input type="tel" id="clsPhone" required placeholder="போன் நம்பர்" class="w-full border border-amber-300 bg-white rounded-lg px-3 py-1.5 text-xs focus:outline-none focus:border-[#0D3B24]" />
+        <input type="text" id="clsCity" required placeholder="ஊர்" class="w-full border border-amber-300 bg-white rounded-lg px-3 py-1.5 text-xs focus:outline-none focus:border-[#0D3B24]" />
+        <button type="submit" class="w-full bg-[#0D3B24] hover:brightness-110 text-white font-extrabold py-2 rounded-lg text-xs shadow transition cursor-pointer">
           Submit
         </button>
       </form>
@@ -249,9 +181,8 @@
       e.preventDefault();
       const name = document.getElementById('visName').value.trim();
       const phone = document.getElementById('visPhone').value.trim();
-      const selected = document.querySelector('input[name="visPlace"]:checked');
-      const place = selected ? selected.value : '';
-      const msg = `இலவச ஆலோசனைக் கூடம் பதிவு:%0Aபெயர்: ${encodeURIComponent(name)}%0Aபோன் நம்பர்: ${encodeURIComponent(phone)}%0Aதேர்ந்தெடுத்த ஊர்: ${encodeURIComponent(place)}`;
+      const place = document.getElementById('visPlace').value;
+      const msg = `இலவச ஆலோசனைக் கூடம் பதிவு:%0Aபெயர்: ${encodeURIComponent(name)}%0Aபோன் நம்பர்: ${encodeURIComponent(phone)}%0Aநேரடியாகப் பார்ப்பதற்கான இடத்தேர்வு: ${encodeURIComponent(place)}`;
       window.open(`https://wa.me/917992027992?text=${msg}`, '_blank');
     }
   </script>
